@@ -1,5 +1,17 @@
 # Bentley's Advertising
 
+<p align="center">
+  <img src="https://img.shields.io/badge/BentleyPlayz-Creator-8B5CF6?style=for-the-badge" alt="BentleyPlayz Creator" />
+  <img src="https://img.shields.io/badge/Stardew%20Valley-1.6-2EA44F?style=for-the-badge" alt="Stardew Valley 1.6" />
+  <img src="https://img.shields.io/badge/SMAPI-4.x-2563EB?style=for-the-badge" alt="SMAPI 4.x" />
+  <img src="https://img.shields.io/github/actions/workflow/status/bentleyplayz59-creator/BentleyPlayz_Advertising/build.yml?branch=main&style=for-the-badge&label=build" alt="Build status" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/bentleyplayz59-creator/BentleyPlayz_Advertising/releases"><img src="https://img.shields.io/badge/DOWNLOAD-GitHub%20Releases-7C3AED?style=for-the-badge&logo=github" alt="Download releases" /></a>
+  &nbsp; <a href="https://discord.gg/g88sJZpdq9">Discord Support</a>
+</p>
+
 A Stardew Valley SMAPI mod by Bentley Playz. **Version 1.1.0 (multiplayer integration preview).**
 
 Pelican Town's businesses now compete for your attention: randomized advertisement popups appear on a timer, advertising letters turn up in your mailbox, and you can spend gold on temporary ad-free subscriptions.
@@ -7,7 +19,7 @@ Pelican Town's businesses now compete for your attention: randomized advertiseme
 ## Installation
 
 1. Install the game and [SMAPI](https://smapi.io) (on Android, use a SMAPI launcher for Android). The mod needs SMAPI 4.3.0 or newer.
-2. Download the release ZIP (`BentleyPlayz.Advertising 1.0.0.zip`) and extract it.
+2. Download the latest installable ZIP from the [GitHub Releases page](https://github.com/${owner}/BentleyPlayz_Advertising/releases) and extract it.
 3. Copy the `BentleyPlayz.Advertising` folder into your SMAPI `Mods` folder (your launcher shows where that is on Android).
 4. Start the game through SMAPI. A welcome screen appears the first time you load a save.
 
@@ -105,4 +117,9 @@ First official production release.
 
 ## Build
 
-GitHub Actions uses the official Pathoschild SMAPI mod build workflow. It provisions the .NET SDK and Stardew Valley reference assemblies, builds the DLL, creates the release ZIP and uploads it as a workflow artifact. No game DLLs are stored in this repository.
+GitHub Actions uses the official Pathoschild SMAPI mod build workflow. It provisions the .NET SDK and Stardew Valley reference assemblies, builds the DLL, creates the installable release ZIP, and publishes downloadable build output. No game DLLs are stored in this repository.
+
+
+## Support
+
+Join the [BentleyPlayz Discord Support Server](https://discord.gg/g88sJZpdq9) for installation help and bug reports.
