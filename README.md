@@ -19,7 +19,7 @@ Pelican Town's businesses now compete for your attention: randomized advertiseme
 ## Installation
 
 1. Install the game and [SMAPI](https://smapi.io) (on Android, use a SMAPI launcher for Android). The mod needs SMAPI 4.3.0 or newer.
-2. Download the latest installable ZIP from the [GitHub Releases page](https://github.com/${owner}/BentleyPlayz_Advertising/releases) and extract it.
+2. Download the latest installable ZIP from the [GitHub Releases page](https://github.com/bentleyplayz59-creator/BentleyPlayz_Advertising/releases) and extract it.
 3. Copy the `BentleyPlayz.Advertising` folder into your SMAPI `Mods` folder (your launcher shows where that is on Android).
 4. Start the game through SMAPI. A welcome screen appears the first time you load a save.
 
